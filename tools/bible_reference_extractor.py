@@ -19,6 +19,21 @@ BIBLE_BOOKS = [
     "Hebrews", "James", "1 Peter", "2 Peter", "1 John", "2 John", "3 John", "Jude", "Revelation"
 ]
 
+SINGLE_CHAPTER_BOOKS = {"Obadiah", "Philemon", "2 John", "3 John", "Jude"}
+
+
+def normalize_single_chapter_reference(ref):
+    """Keep verse citations in one-chapter books from inventing chapter 2+."""
+    if ref.get("book") not in SINGLE_CHAPTER_BOOKS or ref.get("chapter") in (None, 1):
+        return ref
+    ref["chapter"] = 1
+    label = ref.get("reference_text") or ""
+    book = re.escape(ref["book"])
+    ref["reference_text"] = re.sub(
+        rf"^({book}\s+)\d+(?=:\d+)", r"\g<1>1", label, count=1, flags=re.IGNORECASE
+    )
+    return ref
+
 class BibleReferenceExtractor:
     """
     A class to extract KJV Bible references from sermon transcripts using an
@@ -446,7 +461,7 @@ class BibleReferenceExtractor:
                             print(f"Drop unvalidated ref: {ref_text!r} not in chunk")
                             continue
 
-                        processed_refs.append(new_ref)
+                        processed_refs.append(normalize_single_chapter_reference(new_ref))
                     except Exception as e:
                         print(f"Error processing reference #{i}: {e}")
                 

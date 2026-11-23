@@ -10229,5 +10229,18 @@
     "end_time": 1338.5000305175781,
     "point_summary": "Walking in truth requires embodying it, as Paul's charge to imitate what was \"seen in me\" demonstrates that lived obedience must accompany proclaimed doctrine.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Philippians",
+    "chapter": 2,
+    "verse": null,
+    "reference_text": "Philippians 2",
+    "context": "Philippians chapter 2 that He was made in the likeness of men",
+    "is_implicit": false,
+    "video_id": "HYeUBdxk7xg",
+    "start_time": 2449.3800048828125,
+    "end_time": 2524.3800048828125,
+    "point_summary": "Philippians 2's declaration that Christ \"was made in the likeness of men\" grounds the sermon's first movement: the incarnation as God literally coming down to sinful humanity, paralleling God's descent to Sinai.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

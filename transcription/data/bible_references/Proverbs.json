@@ -8214,5 +8214,18 @@
     "end_time": 2422.340036392212,
     "point_summary": "Truth is something to be actively acquired and never surrendered — \"buy the truth and sell it not\" — summarizing the sermon's counsel to stay in the Word as the only reliable anchor against being led astray.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Proverbs",
+    "chapter": 13,
+    "verse": 15,
+    "reference_text": "Proverbs 13:15",
+    "context": "the Bible says the way of transgressors is hard",
+    "is_implicit": true,
+    "video_id": "oeznXQiYYoo",
+    "start_time": 1094.7400207519531,
+    "end_time": 1161.3200073242188,
+    "point_summary": "Brief mention; no exposition in this segment.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

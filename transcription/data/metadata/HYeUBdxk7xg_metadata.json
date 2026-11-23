@@ -1,0 +1,54 @@
+{
+  "video_id": "HYeUBdxk7xg",
+  "title": "\"Stand Up And Bless The Lord Your God - Part One\" Nehemiah 9:1-15",
+  "publish_date": "20261122",
+  "audio_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/audio/HYeUBdxk7xg.mp3",
+  "transcript_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/transcripts/HYeUBdxk7xg.json",
+  "srt_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/subtitles/HYeUBdxk7xg.srt",
+  "vtt_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/subtitles/HYeUBdxk7xg.vtt",
+  "duration": 2874.0,
+  "transcription_timestamp": "2026-11-22T21:14:01.529333",
+  "model": "whisper-1",
+  "notes_schema_version": 3,
+  "notes": {
+    "introduction": "An exposition of Nehemiah 9:1-15 on the praise and worship of God, tracing three phrases from verse 13-15 ('thou camest down,' 'thou madest known,' 'thou gavest them') through parallel passages in the Gospel of John. Part one of a two-part series covering Nehemiah 9:1-15, with part two covering verses 16-31.",
+    "themes": [
+      "worship and praise",
+      "incarnation of christ",
+      "god's provision",
+      "eternal life",
+      "confession of sin",
+      "scripture reading"
+    ],
+    "sections": [
+      {
+        "t": 46,
+        "heading": "Context of Nehemiah 9"
+      },
+      {
+        "t": 138,
+        "heading": "Overview of Verses 6-12"
+      },
+      {
+        "t": 516,
+        "heading": "Thou Camest Down: God's Descent"
+      },
+      {
+        "t": 838,
+        "heading": "Thou Madest Known: God's Communication"
+      },
+      {
+        "t": 1402,
+        "heading": "Thou Gavest Them: God's Provision"
+      },
+      {
+        "t": 2196,
+        "heading": "The Promise of Eternal Life"
+      },
+      {
+        "t": 2626,
+        "heading": "Call to Bless the Lord"
+      }
+    ]
+  }
+}

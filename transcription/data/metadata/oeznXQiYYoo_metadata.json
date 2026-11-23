@@ -1,0 +1,58 @@
+{
+  "video_id": "oeznXQiYYoo",
+  "title": "\"Stand Up And Bless The Lord Your God - Part Two\"  Nehemiah 9:16-31",
+  "publish_date": "20261123",
+  "audio_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/audio/oeznXQiYYoo.mp3",
+  "transcript_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/transcripts/oeznXQiYYoo.json",
+  "srt_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/subtitles/oeznXQiYYoo.srt",
+  "vtt_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/subtitles/oeznXQiYYoo.vtt",
+  "duration": 2914.0,
+  "transcription_timestamp": "2026-11-22T21:09:32.739221",
+  "model": "whisper-1",
+  "notes_schema_version": 3,
+  "notes": {
+    "introduction": "An exposition of Nehemiah 9:16-31 tracing Israel's rebellion and God's faithfulness across the wilderness period and the era of the judges, structured around seven attributes of God's character drawn from the text. Part two of a series on Nehemiah 9, with supporting passages from Hebrews, Acts, Matthew, 1 and 2 Peter, 1 Corinthians, and 2 Timothy.",
+    "themes": [
+      "god's faithfulness",
+      "rebellion and disobedience",
+      "divine provision",
+      "guidance and direction",
+      "victory and deliverance",
+      "praise and worship"
+    ],
+    "sections": [
+      {
+        "t": 0,
+        "heading": "Review of Part One"
+      },
+      {
+        "t": 92,
+        "heading": "Israel's Pride and Disobedience"
+      },
+      {
+        "t": 282,
+        "heading": "God's Mercy Despite Rebellion"
+      },
+      {
+        "t": 380,
+        "heading": "Seven Truths Introduced"
+      },
+      {
+        "t": 425,
+        "heading": "God's Provision of Direction"
+      },
+      {
+        "t": 935,
+        "heading": "God's Instruction and Sustenance"
+      },
+      {
+        "t": 1925,
+        "heading": "Victory and Deliverance in the Land"
+      },
+      {
+        "t": 2625,
+        "heading": "Summary and Call to Praise"
+      }
+    ]
+  }
+}

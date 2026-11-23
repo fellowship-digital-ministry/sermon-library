@@ -24373,5 +24373,18 @@
     "end_time": 422.67999267578125,
     "point_summary": "Satan's blinding of unbelievers' minds (2 Cor. 4:4) is invoked to underscore the privilege of those who have free access to Scripture, contrasting spiritual darkness with the knowable truth available to believers.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "2 Corinthians",
+    "chapter": 8,
+    "verse": 9,
+    "reference_text": "2 Corinthians 8:9",
+    "context": "for you know the grace of our Lord Jesus Christ that though he was rich, yet for your sakes he became poor. Why? That ye through his poverty might be rich",
+    "is_implicit": false,
+    "video_id": "HYeUBdxk7xg",
+    "start_time": 702.2400054931641,
+    "end_time": 768.2200012207031,
+    "point_summary": "Christ's incarnation is framed as the ultimate \"coming down,\" with 2 Corinthians 8:9 confirming that the eternally rich Son became poor so that believers might be made rich through him.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

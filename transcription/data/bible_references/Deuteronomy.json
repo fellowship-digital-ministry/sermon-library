@@ -5198,5 +5198,18 @@
     "end_time": 2531.9400329589844,
     "point_summary": "Deuteronomy's repeated commands to \"take heed\" (10 times) and \"hearken unto\" God's instruction (14 times) underscore that attentive obedience to Scripture is the consistent, urgent call of the entire book.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Deuteronomy",
+    "chapter": 6,
+    "verse": null,
+    "reference_text": "Deuteronomy 6",
+    "context": "Deuteronomy 6 gave them a warning that when you go into the land and you live, dwell in houses that you didn't build and you eat from vineyards that you didn't plant, beware lest thou forget the Lord. That's the warning of Deuteronomy 6.",
+    "is_implicit": false,
+    "video_id": "oeznXQiYYoo",
+    "start_time": 1979.4400482177734,
+    "end_time": 2045.0800476074219,
+    "point_summary": "Deuteronomy 6's warning against forgetting God when enjoying unearned prosperity—houses, vineyards, abundance—frames Israel's later spiritual failure as precisely the covenant unfaithfulness Moses had foretold.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

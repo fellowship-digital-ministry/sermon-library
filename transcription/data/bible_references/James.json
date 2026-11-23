@@ -15000,5 +15000,31 @@
     "end_time": 2653.1200408935547,
     "point_summary": "Brief mention; no exposition in this segment.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "James",
+    "chapter": 1,
+    "verse": 22,
+    "reference_text": "James 1:22",
+    "context": "I wanna be a doer of the word and not a hearer only",
+    "is_implicit": true,
+    "video_id": "oeznXQiYYoo",
+    "start_time": 252.9600067138672,
+    "end_time": 326.8800048828125,
+    "point_summary": "Observing Israel's refusal to obey warns believers to guard their own hearts, ensuring they are doers of the Word and not hearers only.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "James",
+    "chapter": 1,
+    "verse": 22,
+    "reference_text": "James 1:22",
+    "context": "be doers of the word, not hearers only",
+    "is_implicit": true,
+    "video_id": "HYeUBdxk7xg",
+    "start_time": 2728.3800048828125,
+    "end_time": 2796.3800048828125,
+    "point_summary": "Brief mention; no exposition in this segment.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

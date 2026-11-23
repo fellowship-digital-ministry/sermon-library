@@ -36892,5 +36892,31 @@
     "end_time": 2260.1400146484375,
     "point_summary": "Walking in God's truth is a chosen, disciplined commitment—echoing the psalmist's prayer, \"Teach me thy way, O Lord; I will walk in thy truth.\"",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Psalms",
+    "chapter": 119,
+    "verse": 105,
+    "reference_text": "Psalm 119:105",
+    "context": "Psalm 119 verse 105 says, thy word is a lamp unto my feet and a light unto my path",
+    "is_implicit": true,
+    "video_id": "oeznXQiYYoo",
+    "start_time": 595.1400146484375,
+    "end_time": 668.1000289916992,
+    "point_summary": "God's word functions today as the believer's guiding light, paralleling the pillar of cloud and fire that directed Israel, providing direction through its principles when seeking God's will.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Psalms",
+    "chapter": 116,
+    "verse": 1,
+    "reference_text": "Psalm 116",
+    "context": "we were looking at Psalm 116",
+    "is_implicit": false,
+    "video_id": "oeznXQiYYoo",
+    "start_time": 1788.4200439453125,
+    "end_time": 1853.9000434875488,
+    "point_summary": "Knowing God's wondrous works is a prerequisite for speaking of them, so ignorance of Scripture leaves believers unable to fulfill that calling.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

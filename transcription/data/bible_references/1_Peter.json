@@ -12621,5 +12621,44 @@
     "end_time": 567.6400146484375,
     "point_summary": "Just as a healthy infant naturally craves milk, believers ought to have an instinctive, urgent desire for God's Word as the necessary means of growing in truth.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "1 Peter",
+    "chapter": 1,
+    "verse": null,
+    "reference_text": "1 Peter 1",
+    "context": "Look over at 1 Peter, if you will, in chapter number 1. 1 Peter chapter number 1.",
+    "is_implicit": false,
+    "video_id": "oeznXQiYYoo",
+    "start_time": 1574.4200439453125,
+    "end_time": 1643.4200439453125,
+    "point_summary": "God's abundant mercy in regenerating believers to a living hope is applied as the spiritual counterpart to the physical provision Nehemiah's people lacked nothing of — believers today lack nothing spiritually.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "1 Peter",
+    "chapter": 1,
+    "verse": 3,
+    "reference_text": "1 Peter 1:3",
+    "context": "Blessed be the God and Father of our Lord Jesus Christ, which according to his abundant mercy hath begotten us again into a lively hope by the resurrection of Jesus Christ from the dead, to an inheritance incorruptible and undefiled, and that fadeth not away, reserved in heaven for you",
+    "is_implicit": false,
+    "video_id": "oeznXQiYYoo",
+    "start_time": 1643.4200439453125,
+    "end_time": 1720.4200439453125,
+    "point_summary": "God's abundant mercy has regenerated believers into a living hope and an incorruptible, heavenly inheritance kept secure by His power — meaning they lack nothing spiritually.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "1 Peter",
+    "chapter": 1,
+    "verse": 5,
+    "reference_text": "1 Peter 1:5",
+    "context": "who are kept by the power of God through faith unto salvation, ready to be revealed in the last time",
+    "is_implicit": false,
+    "video_id": "oeznXQiYYoo",
+    "start_time": 1643.4200439453125,
+    "end_time": 1720.4200439453125,
+    "point_summary": "God's preservation of believers is total — kept by his power through faith unto salvation — applied here as the spiritual counterpart to Israel lacking nothing in the wilderness.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

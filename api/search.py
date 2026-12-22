@@ -416,8 +416,8 @@ def generate_suggested_queries(original_query: str, max_suggestions: int = 3) ->
                 How to be saved according to scripture"""},
                 {"role": "user", "content": f"Original query: '{original_query}'\nPlease suggest 3 alternative search queries."}
             ],
-            temperature=0.7,
-            max_tokens=150
+            max_completion_tokens=150,
+            reasoning_effort="none"
         )
         
         # Parse the response to extract the suggested queries

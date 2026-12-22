@@ -42,9 +42,9 @@ SEARCH_TOP_K = int(os.environ.get("SEARCH_TOP_K", "5"))
 #                         than a clean panel for your congregation.
 ANSWER_SCORE_FLOOR = float(os.environ.get("ANSWER_SCORE_FLOOR", "0.38"))
 SOURCE_SCORE_FLOOR = float(os.environ.get("SOURCE_SCORE_FLOOR", "0.55"))
-COMPLETION_MODEL = os.environ.get("COMPLETION_MODEL", "gpt-4o")  # OpenAI direct: suggested-query generation
+COMPLETION_MODEL = os.environ.get("COMPLETION_MODEL", "gpt-6-luna")  # OpenAI direct: suggested-query generation
 ANSWER_MODEL = os.environ.get("ANSWER_MODEL", "anthropic/claude-sonnet-4.6")  # OpenRouter slug: main grounded answer
-TRANSLATION_MODEL = os.environ.get("TRANSLATION_MODEL", "gpt-4o")  # OpenAI direct: translations
+TRANSLATION_MODEL = os.environ.get("TRANSLATION_MODEL", "gpt-6-luna")  # OpenAI direct: translations
 
 # Path to metadata directory
 METADATA_DIR = os.environ.get("METADATA_DIR", "./transcription/data/metadata")
@@ -170,8 +170,8 @@ async def translate_text(text: str, source_lang: str, target_lang: str = "en"):
         response = openai_client.chat.completions.create(
             model=TRANSLATION_MODEL,
             messages=[{"role": "system", "content": "You are a professional translator."}, {"role": "user", "content": prompt}],
-            temperature=0.3,
-            max_tokens=1024,
+            max_completion_tokens=1024,
+            reasoning_effort="none",
         )
         return response.choices[0].message.content.strip()
     except Exception as e:

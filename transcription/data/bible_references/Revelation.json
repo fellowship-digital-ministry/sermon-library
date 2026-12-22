@@ -21916,5 +21916,18 @@
     "end_time": 2449.3800048828125,
     "point_summary": "Christ's declaration \"I was dead, but now I am alive forevermore\" is cited as the eternal reminder heaven's inhabitants will carry of what His redemption cost.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Revelation",
+    "chapter": 4,
+    "verse": 1,
+    "reference_text": "Revelation 4",
+    "context": "as we look at Revelation chapter four",
+    "is_implicit": true,
+    "video_id": "xXZDyGXVANM",
+    "start_time": 2375.5,
+    "end_time": 2436.5000076293945,
+    "point_summary": "The crowns awarded at the judgment seat of Christ are not eternal possessions but will be cast back at the feet of God, as Revelation 4 illustrates.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

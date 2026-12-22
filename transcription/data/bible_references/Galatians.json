@@ -9280,5 +9280,57 @@
     "end_time": 2047.500015258789,
     "point_summary": "The law functions as a schoolmaster that condemns and points sinners to Christ, demonstrating that life cannot be earned by law-keeping but only through Christ's finished work.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Galatians",
+    "chapter": 2,
+    "verse": 20,
+    "reference_text": "Galatians 2:20",
+    "context": "I am crucified with Christ",
+    "is_implicit": true,
+    "video_id": "xXZDyGXVANM",
+    "start_time": 2125.0,
+    "end_time": 2184.1199951171875,
+    "point_summary": "Paul's declaration \"I am crucified with Christ\" is cited as a call to the same crucified, obedient life he modeled—dying to self daily in order to live for God's glory.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Galatians",
+    "chapter": 5,
+    "verse": 22,
+    "reference_text": "Galatians 5:22",
+    "context": "the fruit of the Spirit, love, joy, peace, long-suffering",
+    "is_implicit": true,
+    "video_id": "mtYo5Rj3Cto",
+    "start_time": 578.0,
+    "end_time": 644.5999984741211,
+    "point_summary": "Brief mention; no exposition in this segment.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Galatians",
+    "chapter": 4,
+    "verse": 22,
+    "reference_text": "put off the old man and put on the new man",
+    "context": "And God tells us that we're to put off the old man and put on the new man",
+    "is_implicit": true,
+    "video_id": "XgYaxEOoLJE",
+    "start_time": 2264.560028076172,
+    "end_time": 2328.3200073242188,
+    "point_summary": "Brief mention; no exposition in this segment.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Galatians",
+    "chapter": 5,
+    "verse": 16,
+    "reference_text": "if we walk in the spirit, we shall not fulfill the lust of the flesh",
+    "context": "God tells us that if we walk in the spirit, we shall not fulfill the lust of the flesh",
+    "is_implicit": true,
+    "video_id": "XgYaxEOoLJE",
+    "start_time": 2264.560028076172,
+    "end_time": 2328.3200073242188,
+    "point_summary": "Walking in the Spirit—not eradicating the flesh, but refusing to fulfill its lusts—is the practical righteousness that keeps sin from hindering prayer.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

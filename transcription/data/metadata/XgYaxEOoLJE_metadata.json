@@ -1,0 +1,58 @@
+{
+  "video_id": "XgYaxEOoLJE",
+  "title": "\"Fervent Prayer\"  James 5:13-20",
+  "publish_date": "20261213",
+  "audio_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/audio/XgYaxEOoLJE.mp3",
+  "transcript_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/transcripts/XgYaxEOoLJE.json",
+  "srt_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/subtitles/XgYaxEOoLJE.srt",
+  "vtt_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/subtitles/XgYaxEOoLJE.vtt",
+  "duration": 3398.0,
+  "transcription_timestamp": "2026-12-22T09:26:29.513710",
+  "model": "whisper-1",
+  "notes_schema_version": 3,
+  "notes": {
+    "introduction": "An exposition of James 5:13-20 on fervent prayer, closing a year-long study of James. Three reasons to pray and three hindrances to prayer are drawn from the passage, with Elijah's example in verses 17-18 as the closing illustration.",
+    "themes": [
+      "prayer",
+      "hindrances to prayer",
+      "unconfessed sin",
+      "unresolved conflict",
+      "faith and unbelief",
+      "spiritual maturity"
+    ],
+    "sections": [
+      {
+        "t": 0,
+        "heading": "Introduction and Series Context"
+      },
+      {
+        "t": 96,
+        "heading": "Prayer Emphasized in James 5"
+      },
+      {
+        "t": 436,
+        "heading": "Clarifying Difficult Verses in the Passage"
+      },
+      {
+        "t": 864,
+        "heading": "Three Reasons to Pray"
+      },
+      {
+        "t": 1912,
+        "heading": "Hindrance One: Unbelief"
+      },
+      {
+        "t": 2145,
+        "heading": "Hindrance Two: Unconfessed Sin"
+      },
+      {
+        "t": 2425,
+        "heading": "Hindrance Three: Unresolved Conflict"
+      },
+      {
+        "t": 3084,
+        "heading": "Elijah as Example of Fervent Prayer"
+      }
+    ]
+  }
+}

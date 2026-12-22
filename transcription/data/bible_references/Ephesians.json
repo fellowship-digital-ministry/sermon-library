@@ -19602,5 +19602,70 @@
     "end_time": 1041.3200378417969,
     "point_summary": "Ephesians 6:4's language of nurturing children in the \"admonition of the Lord\" is cited as evidence that Scripture itself serves as the parenting instruction manual people claim does not exist.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Ephesians",
+    "chapter": 3,
+    "verse": 20,
+    "reference_text": "Ephesians 3:20",
+    "context": "he's able to do exceeding abundantly above all that we ask or think",
+    "is_implicit": true,
+    "video_id": "mtYo5Rj3Cto",
+    "start_time": 836.9199981689453,
+    "end_time": 897.7200012207031,
+    "point_summary": "God's ability to do \"exceeding abundantly above all that we ask or think\" is cited as the theological ground for making prayer an immediate first response to affliction rather than a last resort.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Ephesians",
+    "chapter": 3,
+    "verse": 20,
+    "reference_text": "Ephesians 3:20",
+    "context": "He is able to do exceeding abundantly above all that I ask or think",
+    "is_implicit": true,
+    "video_id": "mtYo5Rj3Cto",
+    "start_time": 2194.5800170898438,
+    "end_time": 2294.980010986328,
+    "point_summary": "God's capacity to do \"exceeding abundantly above all that we ask or think\" is cited as the believer's confidence that prayer in affliction is not futile, even when faith in an unseen God is harder than seeking visible human help.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Ephesians",
+    "chapter": 2,
+    "verse": 8,
+    "reference_text": "Ephesians 2:8",
+    "context": "we're saved by grace through faith alone",
+    "is_implicit": true,
+    "video_id": "XgYaxEOoLJE",
+    "start_time": 1276.02001953125,
+    "end_time": 1335.02001953125,
+    "point_summary": "Salvation is by grace through faith alone, not works—but genuine faith produces works, correcting a common misreading of James.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Ephesians",
+    "chapter": 2,
+    "verse": 10,
+    "reference_text": "Ephesians 2:10",
+    "context": "we are his workmanship created in Christ Jesus unto good works",
+    "is_implicit": true,
+    "video_id": "XgYaxEOoLJE",
+    "start_time": 1276.02001953125,
+    "end_time": 1335.02001953125,
+    "point_summary": "Salvation by grace through faith issues in good works, as Ephesians 2:10's \"workmanship created unto good works\" is invoked to clarify that James's emphasis on works demonstrates faith rather than earns salvation.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Ephesians",
+    "chapter": 3,
+    "verse": 20,
+    "reference_text": "Ephesians 3:20",
+    "context": "Now unto him which is able to do exceeding, abundantly above all that we ask or think",
+    "is_implicit": true,
+    "video_id": "XgYaxEOoLJE",
+    "start_time": 2049.9000244140625,
+    "end_time": 2125.6800231933594,
+    "point_summary": "Unbelief is identified as the primary hindrance to prayer, with Ephesians 3:20 invoked to show that God's limitless ability is undermined not by His power but by our failure to trust it.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

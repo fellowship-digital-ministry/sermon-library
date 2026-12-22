@@ -1,0 +1,58 @@
+{
+  "video_id": "7uR61YjDma4",
+  "title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+  "publish_date": "20261130",
+  "audio_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/audio/7uR61YjDma4.mp3",
+  "transcript_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/transcripts/7uR61YjDma4.json",
+  "srt_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/subtitles/7uR61YjDma4.srt",
+  "vtt_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/subtitles/7uR61YjDma4.vtt",
+  "duration": 3531.0,
+  "transcription_timestamp": "2026-12-22T09:13:09.861197",
+  "model": "whisper-1",
+  "notes_schema_version": 3,
+  "notes": {
+    "introduction": "An exposition of James 5:1-12 on endurance through trials, addressed to believers suffering under the mistreatment of wealthy landowners, with the title phrase drawn from verse 11. The passage is treated in three movements: acknowledgment of the believers' troubles, confidence built on the return of Christ, and redirection of thought toward the examples of the prophets, Job, and Christ himself.",
+    "themes": [
+      "endurance through trials",
+      "patience",
+      "the return of christ",
+      "prayer in affliction",
+      "integrity under pressure",
+      "examples of suffering in scripture"
+    ],
+    "sections": [
+      {
+        "t": 0,
+        "heading": "Introduction and Context of James 5"
+      },
+      {
+        "t": 333,
+        "heading": "James Acknowledges Their Troubles"
+      },
+      {
+        "t": 624,
+        "heading": "Troubles Leading to Prayer, God as Lord of Hosts"
+      },
+      {
+        "t": 956,
+        "heading": "James Builds Their Confidence, the Coming of the Lord"
+      },
+      {
+        "t": 1675,
+        "heading": "James Directs Their Thoughts"
+      },
+      {
+        "t": 1820,
+        "heading": "The Example of the Prophets and Job"
+      },
+      {
+        "t": 2330,
+        "heading": "The Example of Christ's Suffering"
+      },
+      {
+        "t": 3115,
+        "heading": "Retaining Integrity in the Midst of Trouble"
+      }
+    ]
+  }
+}

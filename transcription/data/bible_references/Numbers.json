@@ -3339,5 +3339,18 @@
     "end_time": 1523.3200073242188,
     "point_summary": "Brief mention; no exposition in this segment.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Numbers",
+    "chapter": 21,
+    "verse": 5,
+    "reference_text": "Numbers 21:5",
+    "context": "My soul loatheth this light bread",
+    "is_implicit": true,
+    "video_id": "mtYo5Rj3Cto",
+    "start_time": 1901.9600067138672,
+    "end_time": 1971.3400115966797,
+    "point_summary": "Israel's pattern in the wilderness was to murmur and complain against God's provision rather than pray, even after witnessing extraordinary divine miracles firsthand.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

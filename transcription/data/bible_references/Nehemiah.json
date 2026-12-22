@@ -3651,5 +3651,18 @@
     "end_time": 2668.3800048828125,
     "point_summary": "The Levites' corporate call in Nehemiah 9 — \"stand up and bless the Lord your God forever and ever\" — is pressed as a present-tense summons for believers to worship God as worthy amid current trials, not only in eternity.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Nehemiah",
+    "chapter": 8,
+    "verse": 10,
+    "reference_text": "Nehemiah 8:10",
+    "context": "The joy of the Lord is your strength",
+    "is_implicit": true,
+    "video_id": "mtYo5Rj3Cto",
+    "start_time": 578.0,
+    "end_time": 644.5999984741211,
+    "point_summary": "Brief mention; no exposition in this segment.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

@@ -39544,5 +39544,57 @@
     "end_time": 2596.3800048828125,
     "point_summary": "Christ's promise in John 14:3 is cited as the eternal dimension of God's giving — that alongside salvation, He guaranteed His people would dwell with Him forever.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "John",
+    "chapter": 14,
+    "verse": 3,
+    "reference_text": "John 14:3",
+    "context": "He's given us the promise that He's going to come back and receive us unto Himself that where He is, we may be also",
+    "is_implicit": true,
+    "video_id": "xXZDyGXVANM",
+    "start_time": 2184.1199951171875,
+    "end_time": 2254.5599975585938,
+    "point_summary": "God's promise to return and receive believers unto Himself (John 14:3) grounds the assurance of heaven, but the pressing question the sermon raises is whether believers will live for Him today.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "John",
+    "chapter": 17,
+    "verse": 1,
+    "reference_text": "John 17",
+    "context": "The Lord Jesus Christ in John 17, you can read as he prayed, as he was there in the garden.",
+    "is_implicit": false,
+    "video_id": "XgYaxEOoLJE",
+    "start_time": 131.0800018310547,
+    "end_time": 193.75999450683594,
+    "point_summary": "Brief mention; no exposition in this segment.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "John",
+    "chapter": 4,
+    "verse": 24,
+    "reference_text": "John 4:24",
+    "context": "we would worship him in spirit and in truth",
+    "is_implicit": true,
+    "video_id": "XgYaxEOoLJE",
+    "start_time": 193.75999450683594,
+    "end_time": 262.5199890136719,
+    "point_summary": "Brief mention; no exposition in this segment.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "John",
+    "chapter": 11,
+    "verse": 11,
+    "reference_text": "John 11:11",
+    "context": "Remember when Lazarus was dead, he said to his disciples, Lazarus is asleep.",
+    "is_implicit": true,
+    "video_id": "XgYaxEOoLJE",
+    "start_time": 1400.02001953125,
+    "end_time": 1464.02001953125,
+    "point_summary": "Brief mention; no exposition in this segment.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

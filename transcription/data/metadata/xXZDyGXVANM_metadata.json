@@ -1,0 +1,54 @@
+{
+  "video_id": "xXZDyGXVANM",
+  "title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+  "publish_date": "20261207",
+  "audio_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/audio/xXZDyGXVANM.mp3",
+  "transcript_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/transcripts/xXZDyGXVANM.json",
+  "srt_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/subtitles/xXZDyGXVANM.srt",
+  "vtt_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/subtitles/xXZDyGXVANM.vtt",
+  "duration": 2780.0,
+  "transcription_timestamp": "2026-12-22T09:21:30.669471",
+  "model": "whisper-1",
+  "notes_schema_version": 3,
+  "notes": {
+    "introduction": "An exposition of Exodus 40:1-38 on the completion and dedication of the tabernacle, using the repeated phrase 'the glory of the Lord filled the tabernacle' as a framework for examining obedience, desired outcomes, and the connection between doing what God commands and receiving His blessing. Paul's testimony in Acts 20 and 2 Timothy 4 is brought alongside the Exodus passage.",
+    "themes": [
+      "obedience",
+      "the tabernacle",
+      "the glory of god",
+      "being doers of the word",
+      "finishing well",
+      "bible reading and knowledge"
+    ],
+    "sections": [
+      {
+        "t": 0,
+        "heading": "Introduction and Series Context"
+      },
+      {
+        "t": 139,
+        "heading": "Moses and the Faithfulness of God's Word"
+      },
+      {
+        "t": 324,
+        "heading": "The Desired Outcome: God's Pleasure"
+      },
+      {
+        "t": 602,
+        "heading": "Detailed Obedience in Exodus 39-40"
+      },
+      {
+        "t": 1254,
+        "heading": "Knowing and Doing What God Commands"
+      },
+      {
+        "t": 1865,
+        "heading": "Paul's Desired Outcome in Acts 20"
+      },
+      {
+        "t": 2245,
+        "heading": "Finishing Well: 2 Timothy 4"
+      }
+    ]
+  }
+}

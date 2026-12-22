@@ -1,0 +1,58 @@
+{
+  "video_id": "TvdBcFNB_SM",
+  "title": "\"So They Departed\"  Acts 13:1-5",
+  "publish_date": "20261214",
+  "audio_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/audio/TvdBcFNB_SM.mp3",
+  "transcript_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/transcripts/TvdBcFNB_SM.json",
+  "srt_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/subtitles/TvdBcFNB_SM.srt",
+  "vtt_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/subtitles/TvdBcFNB_SM.vtt",
+  "duration": 2427.0,
+  "transcription_timestamp": "2026-12-22T09:30:05.767851",
+  "model": "whisper-1",
+  "notes_schema_version": 3,
+  "notes": {
+    "introduction": "An exposition of Acts 13:1-5 and 14:26-28 on the first missionary journey of Paul and Barnabas, tracing the direction given by the Holy Spirit at Antioch, the departure of the missionaries, and the debrief upon their return, set within a year-long church theme of being doers of the word.",
+    "themes": [
+      "missionary call",
+      "obedience to god",
+      "local church sending",
+      "first missionary journey",
+      "doers of the word",
+      "saying yes to god"
+    ],
+    "sections": [
+      {
+        "t": 0,
+        "heading": "Opening Context and Text Introduction"
+      },
+      {
+        "t": 238,
+        "heading": "Reading of Acts 13:1-5"
+      },
+      {
+        "t": 332,
+        "heading": "The Direction: Holy Spirit's Call at Antioch"
+      },
+      {
+        "t": 619,
+        "heading": "The Departure: Church Sends Paul and Barnabas"
+      },
+      {
+        "t": 850,
+        "heading": "The Debrief: Return to Antioch in Acts 14:26-28"
+      },
+      {
+        "t": 1034,
+        "heading": "Survey of the First Missionary Journey"
+      },
+      {
+        "t": 1931,
+        "heading": "Establishing Elders and Possible Conversion of Timothy"
+      },
+      {
+        "t": 2117,
+        "heading": "Closing Application: Surrender and Obedience"
+      }
+    ]
+  }
+}

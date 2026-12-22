@@ -8227,5 +8227,18 @@
     "end_time": 1161.3200073242188,
     "point_summary": "Brief mention; no exposition in this segment.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Proverbs",
+    "chapter": 22,
+    "verse": 14,
+    "reference_text": "Proverbs 22:14",
+    "context": "the way of transgressors is hard",
+    "is_implicit": true,
+    "video_id": "XgYaxEOoLJE",
+    "start_time": 1464.02001953125,
+    "end_time": 1525.02001953125,
+    "point_summary": "Brief mention; no exposition in this segment.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

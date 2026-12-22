@@ -10242,5 +10242,70 @@
     "end_time": 2524.3800048828125,
     "point_summary": "Philippians 2's declaration that Christ \"was made in the likeness of men\" grounds the sermon's first movement: the incarnation as God literally coming down to sinful humanity, paralleling God's descent to Sinai.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Philippians",
+    "chapter": 4,
+    "verse": 8,
+    "reference_text": "Philippians 4:8",
+    "context": "In Philippians 4, in verse number 8, he says, think on these things",
+    "is_implicit": false,
+    "video_id": "7uR61YjDma4",
+    "start_time": 1713.7999877929688,
+    "end_time": 1784.9199829101562,
+    "point_summary": "Philippians 4:8's command to think on worthy things is cited as scriptural precedent for James's pastoral strategy of redirecting troubled believers' thought-lives away from consuming anxieties toward God-appointed subjects.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Philippians",
+    "chapter": 1,
+    "verse": 21,
+    "reference_text": "Philippians 1:21",
+    "context": "for me to live as Christ and to die as gain",
+    "is_implicit": true,
+    "video_id": "xXZDyGXVANM",
+    "start_time": 2125.0,
+    "end_time": 2184.1199951171875,
+    "point_summary": "Living for Christ as the consuming purpose of daily life—not merely the hope of heaven—is the point drawn from Paul's declaration that \"to live is Christ and to die is gain.\"",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Philippians",
+    "chapter": 4,
+    "verse": 6,
+    "reference_text": "Philippians 4:6",
+    "context": "take our burdens to the Lord and he said this, and leave it there",
+    "is_implicit": true,
+    "video_id": "mtYo5Rj3Cto",
+    "start_time": 897.7200012207031,
+    "end_time": 977.2000122070312,
+    "point_summary": "Neglecting prayer in affliction—turning to people instead of God—contradicts the direct, unhindered access to the throne of grace secured by Christ's atoning work.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Philippians",
+    "chapter": 4,
+    "verse": 6,
+    "reference_text": "Philippians 4:6",
+    "context": "take it to the Lord in prayer",
+    "is_implicit": true,
+    "video_id": "XgYaxEOoLJE",
+    "start_time": 193.75999450683594,
+    "end_time": 262.5199890136719,
+    "point_summary": "Brief mention; no exposition in this segment.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Philippians",
+    "chapter": 4,
+    "verse": 6,
+    "reference_text": "everything by prayer",
+    "context": "Pray without ceasing and everything by prayer",
+    "is_implicit": true,
+    "video_id": "XgYaxEOoLJE",
+    "start_time": 1844.0400199890137,
+    "end_time": 1907.0600204467773,
+    "point_summary": "Brief mention; no exposition in this segment.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

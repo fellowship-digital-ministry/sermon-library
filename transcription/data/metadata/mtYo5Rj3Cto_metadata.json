@@ -1,0 +1,54 @@
+{
+  "video_id": "mtYo5Rj3Cto",
+  "title": "\"Mountains and Valleys\"  James 5:13",
+  "publish_date": "20261206",
+  "audio_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/audio/mtYo5Rj3Cto.mp3",
+  "transcript_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/transcripts/mtYo5Rj3Cto.json",
+  "srt_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/subtitles/mtYo5Rj3Cto.srt",
+  "vtt_file": "/home/wryan14/Development/experiments/fellowship/sermon-library/transcription/data/subtitles/mtYo5Rj3Cto.vtt",
+  "duration": 2833.0,
+  "transcription_timestamp": "2026-12-22T09:17:16.838602",
+  "model": "whisper-1",
+  "notes_schema_version": 3,
+  "notes": {
+    "introduction": "An exposition of James 5:13 on the two circumstances of the Christian life, affliction and merriness, and the two corresponding commands, prayer and singing psalms, set within a series through the book of James.",
+    "themes": [
+      "prayer",
+      "praise and singing",
+      "affliction",
+      "trials",
+      "the christian life",
+      "mountains and valleys"
+    ],
+    "sections": [
+      {
+        "t": 0,
+        "heading": "Review of James 5:1-12"
+      },
+      {
+        "t": 95,
+        "heading": "Introduction: Mountains and Valleys"
+      },
+      {
+        "t": 468,
+        "heading": "The Two Circumstances: Afflicted and Merry"
+      },
+      {
+        "t": 793,
+        "heading": "The Two Commands: Pray and Sing Psalms"
+      },
+      {
+        "t": 1043,
+        "heading": "Daniel 2: Prayer and God's Answer"
+      },
+      {
+        "t": 1531,
+        "heading": "Singing Psalms: Exodus 15 and Marah"
+      },
+      {
+        "t": 2103,
+        "heading": "The Choice: Applying the Commands"
+      }
+    ]
+  }
+}

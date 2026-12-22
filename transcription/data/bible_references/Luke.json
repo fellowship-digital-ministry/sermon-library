@@ -11763,5 +11763,57 @@
     "end_time": 2118.4200134277344,
     "point_summary": "Christ's resurrection — confirmed by the empty tomb and the angel's declaration \"He is not here, for He is risen\" — is presented as the victorious completion of His atoning work, securing redemption freely offered to all.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Luke",
+    "chapter": 1,
+    "verse": 48,
+    "reference_text": "Luke 1:48",
+    "context": "Mary in Luke 1 in verse number 48 when she says, For he hath regarded the lowest state of his handmaiden, for behold, from henceforth all generations shall call me blessed",
+    "is_implicit": false,
+    "video_id": "7uR61YjDma4",
+    "start_time": 132.1199951171875,
+    "end_time": 196.44000244140625,
+    "point_summary": "The Greek word translated \"count them happy\" in James 5:11 is the same word Mary uses in Luke 1:48 when she declares all generations shall call her blessed, establishing a shared vocabulary of divine pronouncement across both texts.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Luke",
+    "chapter": 12,
+    "verse": 48,
+    "reference_text": "Luke 12:48",
+    "context": "To whom much is given, much is required",
+    "is_implicit": true,
+    "video_id": "xXZDyGXVANM",
+    "start_time": 1423.7200317382812,
+    "end_time": 1487.2400512695312,
+    "point_summary": "Possession of Scripture creates accountability, so that ignorance of God's commands is no excuse—to whom much is given, much is required.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Luke",
+    "chapter": 1,
+    "verse": 37,
+    "reference_text": "Luke 1:37",
+    "context": "nothing is impossible with me",
+    "is_implicit": true,
+    "video_id": "mtYo5Rj3Cto",
+    "start_time": 836.9199981689453,
+    "end_time": 897.7200012207031,
+    "point_summary": "Brief mention; no exposition in this segment.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Luke",
+    "chapter": 22,
+    "verse": 32,
+    "reference_text": "Luke 22:32",
+    "context": "I've prayed for thee. He says that thy faith fail not, and when thou art converted, strengthen thy brethren",
+    "is_implicit": true,
+    "video_id": "XgYaxEOoLJE",
+    "start_time": 1718.02001953125,
+    "end_time": 1782.02001953125,
+    "point_summary": "Christ's prayer for Peter in Luke 22:32 illustrates that \"converted\" can mean restored to truth rather than initially saved, supporting the sermon's reading of James 5:19–20 as addressing straying believers.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

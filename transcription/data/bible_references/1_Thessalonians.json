@@ -9787,5 +9787,18 @@
     "end_time": 1907.0600204467773,
     "point_summary": "Consistent with the broader call to pray without ceasing, prayer is affirmed here as a standing obligation for believers, not an occasional resort.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "1 Thessalonians",
+    "chapter": 4,
+    "verse": 17,
+    "reference_text": "1 Thessalonians 4:17",
+    "context": "he appears in the clouds and we meet him in the air to be ever with him, the rapture of the church",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 1998.699966430664,
+    "end_time": 2063.8599853515625,
+    "point_summary": "Brief mention; no exposition in this segment.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

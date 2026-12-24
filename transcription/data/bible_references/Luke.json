@@ -11815,5 +11815,18 @@
     "end_time": 1782.02001953125,
     "point_summary": "Christ's prayer for Peter in Luke 22:32 illustrates that \"converted\" can mean restored to truth rather than initially saved, supporting the sermon's reading of James 5:19–20 as addressing straying believers.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Luke",
+    "chapter": null,
+    "verse": null,
+    "reference_text": "Luke (disciples rejoicing)",
+    "context": "the disciples came back, and it's recorded in the book of Luke, and they were rejoicing because the devils, the angels, were made subject unto them",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 470.8599853515625,
+    "end_time": 535.260009765625,
+    "point_summary": "The disciples' joy at the subjection of demons is redirected by Jesus toward the greater cause for rejoicing: that their names are written in heaven.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

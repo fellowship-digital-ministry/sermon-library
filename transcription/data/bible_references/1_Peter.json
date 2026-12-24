@@ -13024,5 +13024,31 @@
     "end_time": 3009.6600484848022,
     "point_summary": "Unresolved relational conflict—though Peter addresses husbands and wives specifically—carries a principle broadly applicable to all believers: broken horizontal relationships hinder prayer.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "1 Peter",
+    "chapter": 1,
+    "verse": 7,
+    "reference_text": "1 Peter 1:7",
+    "context": "The Bible says in the book of 1 Peter that those of us that believe, to us that believe, He is precious.",
+    "is_implicit": false,
+    "video_id": "loORqYDize0",
+    "start_time": 605.5599975585938,
+    "end_time": 669.5599975585938,
+    "point_summary": "Brief mention; no exposition in this segment.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "1 Peter",
+    "chapter": 1,
+    "verse": 19,
+    "reference_text": "1 Peter 1:19",
+    "context": "Jesus is the Lamb of God that was slain before the foundation of the world",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 732.5599975585938,
+    "end_time": 792.5599975585938,
+    "point_summary": "Christ's eternality—illustrated by Peter's description of the Lamb slain before the foundation of the world—demonstrates that the Incarnation was not His beginning but His entrance into a sin-cursed world to die for humanity.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

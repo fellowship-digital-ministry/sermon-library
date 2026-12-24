@@ -21929,5 +21929,18 @@
     "end_time": 2436.5000076293945,
     "point_summary": "The crowns awarded at the judgment seat of Christ are not eternal possessions but will be cast back at the feet of God, as Revelation 4 illustrates.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Revelation",
+    "chapter": 1,
+    "verse": 0,
+    "reference_text": "Revelation 1",
+    "context": "Begin to read Revelation chapter 1 and you see how Jesus is making that declaration, I am Alpha and Omega",
+    "is_implicit": false,
+    "video_id": "loORqYDize0",
+    "start_time": 792.5599975585938,
+    "end_time": 863.5599975585938,
+    "point_summary": "Christ's self-declaration as Alpha and Omega in Revelation 1 is cited as scriptural confirmation of His eternality—that He has no beginning and no ending.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

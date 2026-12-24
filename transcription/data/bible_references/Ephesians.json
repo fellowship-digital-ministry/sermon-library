@@ -19667,5 +19667,18 @@
     "end_time": 2125.6800231933594,
     "point_summary": "Unbelief is identified as the primary hindrance to prayer, with Ephesians 3:20 invoked to show that God's limitless ability is undermined not by His power but by our failure to trust it.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Ephesians",
+    "chapter": 2,
+    "verse": 8,
+    "reference_text": "Ephesians 2:8-9",
+    "context": "For by grace are you saved through faith and that not of yourselves, it is the gift of God, not of works, lest any man should boast.",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 1598.8999938964844,
+    "end_time": 1672.1000061035156,
+    "point_summary": "Salvation is entirely grace alone through faith — not grace plus works — because Christ's \"It is finished\" was full payment, leaving nothing for humanity to contribute.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

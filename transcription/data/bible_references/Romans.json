@@ -23294,5 +23294,83 @@
     "end_time": 3288.4200439453125,
     "point_summary": "Faith to overcome unbelief in prayer grows through engagement with Scripture, since \"faith comes by hearing, and hearing by the word of God.\"",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Romans",
+    "chapter": null,
+    "verse": null,
+    "reference_text": "Romans",
+    "context": "According to the book of Romans, there's only one way to make peace with God and that's through the Lord Jesus Christ",
+    "is_implicit": false,
+    "video_id": "loORqYDize0",
+    "start_time": 863.5599975585938,
+    "end_time": 928.5599975585938,
+    "point_summary": "Peace with God is possible only through the Lord Jesus Christ, as the sermon draws on Romans to establish the exclusive ground of reconciliation between sinful humanity and God.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Romans",
+    "chapter": 5,
+    "verse": null,
+    "reference_text": "Romans 5",
+    "context": "God had made it clear that death in Romans chapter 5 is the result of sin",
+    "is_implicit": false,
+    "video_id": "loORqYDize0",
+    "start_time": 1111.5599975585938,
+    "end_time": 1199.5599975585938,
+    "point_summary": "Romans 5 is cited to establish that death entered humanity as the consequence of Adam's one transgression, grounding the need for the salvation that the name Jesus literally means.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Romans",
+    "chapter": 10,
+    "verse": 13,
+    "reference_text": "Romans 10:13",
+    "context": "whosoever shall call upon the name of the Lord shall be saved",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 1411.1199951171875,
+    "end_time": 1471.8399963378906,
+    "point_summary": "The universal scope of salvation — that \"whosoever shall call upon the name of the Lord shall be saved\" — grounds the sermon's point that Christ died for all humanity, Jew and Gentile alike.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Romans",
+    "chapter": 1,
+    "verse": null,
+    "reference_text": "Romans 1",
+    "context": "in Romans chapter number one the Bible tells us that he was declared to be the Son of God with power according to the Spirit of holiness by the resurrection from the dead",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 1789.5399780273438,
+    "end_time": 1862.5799713134766,
+    "point_summary": "The resurrection of Christ is cited from Romans 1 as the divine declaration that Jesus is the Son of God with power, confirming the completed work of salvation announced in \"It is finished.\"",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Romans",
+    "chapter": 6,
+    "verse": 23,
+    "reference_text": "Romans 6:23",
+    "context": "the wage of sin is death, but the gift of God is eternal life through Jesus Christ our Lord",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 2576.219970703125,
+    "end_time": 2663.1399841308594,
+    "point_summary": "Contrasted with the wage of sin (death), God's gift of eternal life through Jesus Christ is identified as the greatest gift anyone can receive or share.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Romans",
+    "chapter": 1,
+    "verse": 16,
+    "reference_text": "Romans 1:16",
+    "context": "the gospel is the power of God unto salvation to everyone that believeth",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 2663.1399841308594,
+    "end_time": 2734.4199829101562,
+    "point_summary": "The gospel as the power of God unto salvation obligates those who possess it to declare it openly, since hiding it leaves the lost without the one thing they most need.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

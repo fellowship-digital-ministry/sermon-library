@@ -9332,5 +9332,70 @@
     "end_time": 2328.3200073242188,
     "point_summary": "Walking in the Spirit—not eradicating the flesh, but refusing to fulfill its lusts—is the practical righteousness that keeps sin from hindering prayer.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Galatians",
+    "chapter": 4,
+    "verse": 1,
+    "reference_text": "Galatians 4:1",
+    "context": "Now I say that the heir, as long as he is a child, differeth nothing from a servant, though he be Lord of all, but is under tutors and governors until the time appointed to the father",
+    "is_implicit": false,
+    "video_id": "loORqYDize0",
+    "start_time": 1862.5799713134766,
+    "end_time": 1929.5399780273438,
+    "point_summary": "Galatians 4:1 introduces the \"fullness of the time\" passage, establishing that Christ's birth was not incidental but arrived at a divinely appointed moment prophesied with precision.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Galatians",
+    "chapter": 4,
+    "verse": 4,
+    "reference_text": "Galatians 4:4",
+    "context": "But when the fullness of the time was come, God sent forth his Son, made of a woman, made under the law",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 1929.5399780273438,
+    "end_time": 1998.699966430664,
+    "point_summary": "God's sovereign timing in sending his Son — fulfilled with prophetic precision at the appointed moment — grounds confidence in his faithfulness for all future promises.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Galatians",
+    "chapter": 4,
+    "verse": 4,
+    "reference_text": "Galatians 4:4",
+    "context": "time was come, God sent forth his Son, made of a woman, made under the law",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 1998.699966430664,
+    "end_time": 2063.8599853515625,
+    "point_summary": "God's perfect timing in sending his Son at the precise fulfillment of prophesied conditions grounds confidence that his second coming will likewise arrive exactly on schedule.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Galatians",
+    "chapter": 4,
+    "verse": 5,
+    "reference_text": "Galatians 4:5",
+    "context": "to redeem them that were under the law that we might receive the adoption of sons",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 2063.8599853515625,
+    "end_time": 2128.5799865722656,
+    "point_summary": "Christ's incarnation \"in the fullness of time\" to redeem those under the law is cited as evidence that God's timing is always perfect, grounding confidence in his equally certain, if unscheduled, second coming.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Galatians",
+    "chapter": 4,
+    "verse": 6,
+    "reference_text": "Galatians 4:6",
+    "context": "And because your sons God had sent forth the spirit of his Son into your hearts crying, Abba, Father",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 2063.8599853515625,
+    "end_time": 2128.5799865722656,
+    "point_summary": "God's sending of the Spirit into believers' hearts, enabling the cry of \"Abba, Father,\" is cited as the fruit of Christ's redemptive work in securing the adoption of sons.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

@@ -26843,5 +26843,18 @@
     "end_time": 1525.02001953125,
     "point_summary": "God's chastening of those He loves is presented as a birthmark of genuine believers, grounding physical affliction within a framework of divine discipline toward the saved.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Hebrews",
+    "chapter": 13,
+    "verse": 5,
+    "reference_text": "Hebrews 13:5",
+    "context": "he tells us in Hebrews chapter 13 that he will never leave us nor forsake us",
+    "is_implicit": false,
+    "video_id": "loORqYDize0",
+    "start_time": 331.8399963378906,
+    "end_time": 399.0,
+    "point_summary": "The name Emmanuel — God with us — finds its ongoing, personal fulfillment in the promise of Hebrews 13:5 that God will never leave nor forsake his people, grounding present comfort in that truth.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

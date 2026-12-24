@@ -30535,5 +30535,57 @@
     "end_time": 1220.02001953125,
     "point_summary": "Acts 20 is cited to establish that the terms \"elder,\" \"bishop,\" and \"pastor\" are interchangeable titles for the same local-church office, grounding the James 5 call to summon the elders in a recognized pastoral role.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Acts",
+    "chapter": 15,
+    "verse": null,
+    "reference_text": "Acts 15",
+    "context": "Remember in Acts chapter 15 there was this discussion that took place there",
+    "is_implicit": false,
+    "video_id": "loORqYDize0",
+    "start_time": 1471.8399963378906,
+    "end_time": 1530.6399841308594,
+    "point_summary": "The Jerusalem Council's conclusion that Gentiles are saved the same way as Jews — through Christ alone — illustrates that there is only one way of salvation for all humanity.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Acts",
+    "chapter": 15,
+    "verse": null,
+    "reference_text": "Acts 15",
+    "context": "there's this great dispute that's taking place in Acts chapter 15 as it's recorded for us",
+    "is_implicit": false,
+    "video_id": "loORqYDize0",
+    "start_time": 1471.8399963378906,
+    "end_time": 1530.6399841308594,
+    "point_summary": "The Jerusalem Council's conclusion that Gentiles are saved the same way as Jews—through Christ alone—illustrates that there is only one way of salvation for all humanity.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Acts",
+    "chapter": 9,
+    "verse": 1,
+    "reference_text": "Acts 9",
+    "context": "Acts chapter 9",
+    "is_implicit": false,
+    "video_id": "loORqYDize0",
+    "start_time": 2342.0199584960938,
+    "end_time": 2425.5399780273438,
+    "point_summary": "Paul's encounter on the Damascus road (Acts 9:1) illustrates that confessing Jesus as Lord this side of eternity—as Saul did—leads to salvation and surrender, in contrast to the unavoidable post-mortem confession of Philippians 2:11.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Acts",
+    "chapter": 9,
+    "verse": null,
+    "reference_text": "Acts 9",
+    "context": "as you study Acts chapter 9",
+    "is_implicit": false,
+    "video_id": "loORqYDize0",
+    "start_time": 2425.5399780273438,
+    "end_time": 2499.739974975586,
+    "point_summary": "In Acts 9, Saul's immediate response—\"Who art thou, Lord?\" followed by \"What wilt thou have me to do?\"—illustrates that salvation and surrender were simultaneous, a pattern held up as normative for all who confess Christ.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

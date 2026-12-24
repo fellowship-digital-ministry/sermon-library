@@ -59044,5 +59044,70 @@
     "end_time": 897.7200012207031,
     "point_summary": "God's creative word in Genesis 1:3 — \"Let there be light, and there was light\" — is invoked as evidence that the God who commands prayer is omnipotent, capable of doing the impossible for those who call on Him.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Genesis",
+    "chapter": 3,
+    "verse": 21,
+    "reference_text": "Genesis 3:21",
+    "context": "It says in verse 21, All the way back in Genesis chapter 3, sin entered into the world.",
+    "is_implicit": false,
+    "video_id": "loORqYDize0",
+    "start_time": 1111.5599975585938,
+    "end_time": 1199.5599975585938,
+    "point_summary": "The garments God made from animal skins in Genesis 3:21 are introduced as evidence that, from the moment sin entered, God's redemptive purpose required a blood covering — pointing forward to the cross.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Genesis",
+    "chapter": 3,
+    "verse": 15,
+    "reference_text": "Genesis 3:15",
+    "context": "We find that even in that text of Scripture in Genesis 3 and verse number 15, we find that all the way back there, that God was revealing to His people that one day Messiah would come.",
+    "is_implicit": false,
+    "video_id": "loORqYDize0",
+    "start_time": 1111.5599975585938,
+    "end_time": 1199.5599975585938,
+    "point_summary": "Genesis 3:15 is presented as the earliest prophetic disclosure that Messiah would come, situated within the narrative of sin's entrance and humanity's broken relationship with God.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Genesis",
+    "chapter": 3,
+    "verse": null,
+    "reference_text": "Genesis 3",
+    "context": "after Adam and Eve, of course, their eyes were opened after they took of that fruit, and they ate of that fruit, and their eyes were opened, and they tried to sew fig leaves together to cover their nakedness for shame.",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 1111.5599975585938,
+    "end_time": 1199.5599975585938,
+    "point_summary": "The name Jesus (\"Jehovah is salvation\") reveals redemptive purpose rooted in Genesis 3, where Adam's transgression broke humanity's relationship with God and necessitated the Messiah promised in verse 15.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Genesis",
+    "chapter": 5,
+    "verse": null,
+    "reference_text": "Genesis 5",
+    "context": "you enter into the fifth chapter of the book of Genesis and you find that in the process of time, the boys, the sons, they come to bring an offering, Cain and Abel",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 1199.5599975585938,
+    "end_time": 1268.1199951171875,
+    "point_summary": "Genesis 5's account of Cain and Abel's offerings shows that acceptable worship required blood sacrifice—obedience to what God had revealed to Adam—pointing forward to Christ as the promised substitute.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Genesis",
+    "chapter": 4,
+    "verse": null,
+    "reference_text": "Genesis 4",
+    "context": "Cain and Abel. One brings an offering that's acceptable and one brings an offering that's not acceptable",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 1199.5599975585938,
+    "end_time": 1268.1199951171875,
+    "point_summary": "The sacrificial system introduced at the Fall and passed from Adam to his sons—illustrated in Cain and Abel's offerings—establishes that blood, not human works, is required for acceptable worship, foreshadowing Christ as substitute.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

@@ -7876,5 +7876,18 @@
     "end_time": 739.5200042724609,
     "point_summary": "Christ alone as the one mediator between God and man rules out any human intermediary in confession, grounding the \"confess to one another\" of James 5:16 in mutual horizontal reconciliation rather than sacramental absolution.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "1 Timothy",
+    "chapter": 1,
+    "verse": 15,
+    "reference_text": "1 Timothy 1:15",
+    "context": "1st Timothy 1 and verse 15, that this is a faithful saying and worthy of all acceptation, that Christ Jesus came into the world to save sinners",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 2063.8599853515625,
+    "end_time": 2128.5799865722656,
+    "point_summary": "Christ Jesus came into the world to save sinners — cited as the stated purpose of the Incarnation, grounding the sermon's call to personal knowledge of the name above every name.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

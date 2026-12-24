@@ -37074,5 +37074,18 @@
     "end_time": 3288.4200439453125,
     "point_summary": "Forgiveness available with God (Ps 130:4) is cited as the remedy for unconfessed sin that hinders prayer, urging believers to come clean before God who is ready to pardon.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Psalms",
+    "chapter": 23,
+    "verse": 4,
+    "reference_text": "Psalms 23:4",
+    "context": "yea, though I walk through the valley of the shadow of death, I will fear no evil, why, for thou art with me",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 331.8399963378906,
+    "end_time": 399.0,
+    "point_summary": "David's declaration of fearlessness in the valley of death illustrates the comfort that flows from Emmanuel—God's presence with his people—as the fulfillment of that name's promise.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

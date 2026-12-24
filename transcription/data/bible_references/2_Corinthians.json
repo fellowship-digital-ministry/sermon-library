@@ -24477,5 +24477,57 @@
     "end_time": 2385.8400268554688,
     "point_summary": "2 Corinthians 5:21 grounds the \"righteous man\" of James 5:16 in positional righteousness—the imputed righteousness of Christ credited to the believer's account at salvation.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "2 Corinthians",
+    "chapter": 4,
+    "verse": 3,
+    "reference_text": "2 Corinthians 4:3",
+    "context": "if our gospel be hid, it is hid to them that are lost",
+    "is_implicit": false,
+    "video_id": "loORqYDize0",
+    "start_time": 2576.219970703125,
+    "end_time": 2663.1399841308594,
+    "point_summary": "The hiddenness of the gospel falls precisely on those who most need it — the lost — making the believer's responsibility to declare it urgent rather than optional.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "2 Corinthians",
+    "chapter": 4,
+    "verse": 7,
+    "reference_text": "2 Corinthians 4:7",
+    "context": "we have this treasure in earthen vessels",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 2576.219970703125,
+    "end_time": 2663.1399841308594,
+    "point_summary": "The treasure of the gospel housed in earthen vessels carries an urgent responsibility: if believers keep it hidden, it remains hidden precisely to those who are lost and most need it.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "2 Corinthians",
+    "chapter": 4,
+    "verse": 3,
+    "reference_text": "2 Corinthians 4:3",
+    "context": "if our gospel be hid, it is hid to them that are lost",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 2663.1399841308594,
+    "end_time": 2734.4199829101562,
+    "point_summary": "When the gospel is concealed from believers' witness, it remains hidden precisely to those who are lost and most need it.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "2 Corinthians",
+    "chapter": 4,
+    "verse": 7,
+    "reference_text": "2 Corinthians 4:7",
+    "context": "We have this treasure in earthen vessels",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 2663.1399841308594,
+    "end_time": 2734.4199829101562,
+    "point_summary": "The gospel of Jesus Christ is a treasure held in earthen vessels, and if it remains hidden among believers, it is hidden precisely from the lost who most need it.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]

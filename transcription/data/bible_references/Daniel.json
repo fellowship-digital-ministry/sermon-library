@@ -3443,5 +3443,18 @@
     "end_time": 1513.6000061035156,
     "point_summary": "Daniel's bold request to be brought before the king illustrates that answered prayer produces confident action, not self-generated courage.",
     "point_summary_model": "anthropic/claude-sonnet-4.6"
+  },
+  {
+    "book": "Daniel",
+    "chapter": 9,
+    "verse": 24,
+    "reference_text": "Daniel 9:24-27",
+    "context": "the timeline is so accurate in Daniel's prophecy with regard to the timing of Messiah's birth",
+    "is_implicit": true,
+    "video_id": "loORqYDize0",
+    "start_time": 1929.5399780273438,
+    "end_time": 1998.699966430664,
+    "point_summary": "Daniel's prophecy provided such precise chronological detail about Messiah's arrival that the timing of Christ's birth could be known in advance, illustrating that God's timing is always perfect.",
+    "point_summary_model": "anthropic/claude-sonnet-4.6"
   }
 ]
